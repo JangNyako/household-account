@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#calender{
+    padding: 20px;
+    width: 50vw;
+    background-color: #000000;
+    border-radius: 10px;
+    color: white;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    align-items: center;
+    padding: 10px;
+    margin: 10px;
+}
+.btn{
+    cursor: pointer;
+}
+.week , .days{
+    display: flex;
+    flex-wrap: wrap;
+}
+.week div, .days div{
+    width: 14.28%;
+    text-align: center;
+    padding: 10px 0;
+    border-radius: 5px;
+}
+.days div{
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+.days div:hover{
+    background-color: white;
+    color: rgb(88, 194, 255);
+}
+.days .today{
+    background-color: rgb(88, 194, 255);
+    color: white;
+}
+#month-year{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.days .fade{
+    color:#555;
+}
+
+
+.hidden{
+    display: none;
+}
+#account-form-container {
+  margin: 10px;
+  padding: 15px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+.select-date-type{
+    display: flex;
+    gap: 10px;
+    margin: 10px;
+}
+#account-form{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+}
+
+#account-form button{
+    padding: 0 10px;
+}

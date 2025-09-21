@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Household account</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <header>
+        <h1 id="title">My Household account</h1>
+    </header>
+    <nav>
+        <button class="nav-select">day</button>
+        <button class="nav-select">week</button>
+        <button class="nav-select">month</button>
+        <button class="nav-select">summary</button>
+    </nav>
+    <section id="calender">
+        <div class="header">
+            <div id="prev" class="btn"><i class="fa-solid fa-arrow-left"></i></div>
+            <div id="month-year">날짜</div>
+            <div id="next" class="btn"><i class="fa-solid fa-arrow-right"></i></div>
+        </div>
+        <div class="week">
+            <div>sun</div>
+            <div>mon</div>
+            <div>tue</div>
+            <div>wed</div>
+            <div>thu</div>
+            <div>fri</div>
+            <div>sat</div>
+        </div>
+        <div class="days" id="days"></div>
+    </section>
+    <div id="account-form-container" class="hidden">
+        <div class="select-date-type">
+            <h2 id="selected-date">날짜</h2>
+            <select>
+                <option value="expenses">지출</option>
+                <option value="income">수입</option>
+            </select>
+        </div>
+        <form id="account-form">
+            <label>category: <input type="text" id="item"></label><br>
+            <label>sum: <input type="number" id="amount"></label><br>
+            <label>memo: <input type="text" id="memo"></label><br>
+            <button type="submit">저장</button>
+        </form>
+    </div>
+    <footer>
+        <button class="footer-select">home</button>
+        <button class="footer-select">goal</button>
+        <button class="footer-select">category</button>
+        <button class="footer-select">setting</button>
+    </footer>
+
+    <script src="./main.js"></script>
+</body>
+</html>
+
+<!--
+가계부
+
+1. 카테고리 만들기
+카테고리소분류
+
+2. DB에 내역 저장하고
+해당 날짜 총 금액이 +일 경우 빨간색
+-일 경우 파란색으로 설정
+
+3. day, week칸 만들기
+
+4. summary클릭시 요한달간의 
+4.1) 총 합계금액 보여주기
+4.2) 원그래프로 소비형태 보여주기
+4.3) 저번달이랑 비교하기 (프로토타입)
+
+5) setting에서 고정지출,수입 설정하기
+
+6) 목표
+
+7) 소비내역공유
+-->
